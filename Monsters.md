@@ -6,4 +6,13 @@ Silverfish are small creatures that live above and below ground. Will chase and 
 * Class: Crawler
 * Health: Low
 * Damage: Low
-* Speed: Low
+* Speed: Medium
+
+## Vengefly
+
+Vengeflies are small flying creatures that live above and below ground. Will chase and attack you if you get too close but they mostly mind their own business.
+
+* Class: Flyer
+* Health: Low
+* Damage: Low
+* Speed: Medium
